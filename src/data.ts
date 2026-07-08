@@ -345,11 +345,11 @@ export const projectsData: Project[] = [
     link: "https://github.com/eudsonj/apresentacao2/blob/main/apresentacao2.pptx"
   },
 
-  // --- PORTIFOLIO-2025 Category ---
+  // --- portifolio antigos Category ---
   {
     id: "port-2025",
     title: "PORTIFOLIO-2025",
-    category: "PORTIFOLIO-2025",
+    category: "portifolio antigos",
     headline: "ARQUIVO HISTÓRICO DE TRABALHOS DE EUDSON",
     byline: "Por Eudson Felipe",
     date: "25 de Dezembro de 2024",
@@ -357,6 +357,18 @@ export const projectsData: Project[] = [
     tags: ["Portfólio", "HTML/CSS", "Acervo"],
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600",
     link: "https://eudsonj.github.io/potifolio/index.html"
+  },
+  {
+    id: "port-2026",
+    title: "Portifólio Começo de 2026",
+    category: "portifolio antigos",
+    headline: "PORTFÓLIO DE PROJETOS DO INÍCIO DE 2026",
+    byline: "Por Eudson Felipe",
+    date: "10 de Janeiro de 2026",
+    description: "Apresentação e acervo web completo do início de 2026, consolidando soluções interativas em HTML, CSS, JavaScript e Python.",
+    tags: ["Portfólio", "Estudos", "Projetos"],
+    image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=600",
+    link: "https://eudsonj.github.io/portifolio/portifolio.html#"
   },
 
   // --- snack expo Category ---
