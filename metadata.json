@@ -1,0 +1,6 @@
+{
+  "name": "Planeta Diário Portfolio",
+  "description": "Portfólio interativo no tema de Smallville, com navegação estilo jornal Planeta Diário, manchetes dinâmicas e área secreta na Fortaleza da Solidão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
