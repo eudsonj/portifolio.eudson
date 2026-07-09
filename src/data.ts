@@ -444,7 +444,7 @@ export const projectsData: Project[] = [
     description: "Plataforma web avançada para controle de abastecimentos de veículos, acompanhamento de despesas de combustível, controle de quilometragem e gestão integrada de frota corporativa ou pessoal.",
     tags: ["Abastecimento", "Gestão de Frota", "Combustível", "Dashboard"],
     image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&q=80&w=600",
-    link: "https://abastecimento-qdn7.onrender.com"
+    link: "https://abastecimento-qdn7.onrender.com/"
   },
 
   // --- jogos Category ---
