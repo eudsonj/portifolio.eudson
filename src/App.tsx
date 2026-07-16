@@ -1358,35 +1358,7 @@ export default function App() {
                 </div>
               </div>
 
-              {/* SMALLVILLE CRYPTO METEOR DATABASE */}
-              <div className="bg-[#0c0c0e] border border-white/10 rounded-2xl p-6 text-left">
-                <h3 className="font-serif text-lg font-bold text-white uppercase mb-3 flex items-center gap-2">
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
-                  Banco de Radiação de Meteoros
-                </h3>
-                <p className="text-xs text-white/50 mb-4 font-sans">
-                  Arquivos secretos de Clark Kent identificando mutações genéticas causadas por fragmentos verdes em Smallville:
-                </p>
 
-                <div className="space-y-3 font-mono text-xs">
-                  <div className="flex justify-between items-center p-2 bg-white/5 rounded border border-white/10">
-                    <span className="text-emerald-400 font-bold">KRYPTONITA VERDE</span>
-                    <span className="text-red-400">Enfraquecimento / Dor</span>
-                  </div>
-                  <div className="flex justify-between items-center p-2 bg-white/5 rounded border border-white/10">
-                    <span className="text-red-500 font-bold">KRYPTONITA VERMELHA</span>
-                    <span className="text-red-300">Inibição Reduzida</span>
-                  </div>
-                  <div className="flex justify-between items-center p-2 bg-white/5 rounded border border-white/10">
-                    <span className="text-blue-400 font-bold">KRYPTONITA AZUL</span>
-                    <span className="text-slate-300">Anulação de Poderes</span>
-                  </div>
-                  <div className="flex justify-between items-center p-2 bg-white/5 rounded border border-white/10">
-                    <span className="text-purple-400 font-bold">KRYPTONITA PRETA</span>
-                    <span className="text-slate-300">Divisão de Corpos</span>
-                  </div>
-                </div>
-              </div>
 
             </aside>
           </main>
@@ -1398,9 +1370,7 @@ export default function App() {
                 <p className="font-serif text-white font-bold">© 2026 PLANETA DIÁRIO INC.</p>
                 <p className="text-[11px] text-white/30">Desenvolvido em homenagem à série histórica de Smallville.</p>
               </div>
-              <div className="flex items-center gap-4">
-                <a href="#" onClick={(e) => { e.preventDefault(); setIsUnlocked(false); }} className="text-red-400 hover:underline">Sair da Fortaleza 🔒</a>
-              </div>
+              
             </div>
           </footer>
 
